@@ -1,0 +1,49 @@
+{
+  "users": [
+    {
+      "id": "admin-001",
+      "name": "Администратор",
+      "email": "Microsoft@hotmail.com",
+      "password": "234D92A113",
+      "isAdmin": true,
+      "balance": 100000,
+      "purchases": [],
+      "regDate": "2024-01-01T00:00:00.000Z",
+      "status": "active"
+    }
+  ],
+  "products": [
+    {
+      "id": "win11-pro",
+      "name": "Windows 11 Pro",
+      "description": "Лицензия Windows 11 Pro для одного ПК",
+      "category": "windows",
+      "price": 14999,
+      "code": "XXXXX-XXXXX-XXXXX-XXXXX",
+      "message": "Здравствуйте! Ваш ключ на Windows 11 Pro: {key}",
+      "published": true,
+      "image": "windows",
+      "stock": 999
+    },
+    {
+      "id": "office-2021",
+      "name": "Microsoft Office 2021",
+      "description": "Полный пакет Office для дома и учебы",
+      "category": "apps",
+      "price": 7999,
+      "code": "XXXXX-XXXXX-XXXXX-XXXXX",
+      "message": "Здравствуйте! Ваш ключ на Office 2021: {key}",
+      "published": true,
+      "image": "office",
+      "stock": 999
+    }
+  ],
+  "purchases": [],
+  "promoCodes": [],
+  "serverStats": {
+    "totalUsers": 1,
+    "totalPurchases": 0,
+    "totalRevenue": 0,
+    "lastUpdate": "2024-01-01T00:00:00.000Z"
+  }
+}  
